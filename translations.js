@@ -102,6 +102,8 @@ const PORTFOLIO_DE = {
   "p10.dashboardImage": "Dashboard-Layout ↗",
   "p10.appImage": "Anwendungsstruktur ↗",
   "p10.containerImage": "Container-Architektur ↗",
+  "p10.interactiveDashboardImage": "Screenshot des interaktiven Dashboards ↗",
+  "p10.databaseImage": "Datenbankstruktur ↗",
   "p3.type": "EIGENES PROJEKT · IN ENTWICKLUNG",
   "p3.title": "RAG-Assistent für Finanzberichte",
   "p3.description": "Prototyp eines Retrieval-Augmented-Generation-Assistenten, der Finanzberichte durchsuchbar macht und Fragen dazu beantwortet. Er verbindet PDF-Extraktion, Embeddings, Vektorsuche und Cloud-LLM-APIs.",

@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="182mm" xmlns="http://www.w3.org/2000/svg" height="111mm" version="1.1" viewBox="0 0 691 422" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <ellipse cx="607" cy="245" rx="1" ry="1" fill="#000000" stroke="#000000" stroke-width="1"/>
+   <ellipse cx="623" cy="245" rx="1" ry="1" fill="#000000" stroke="#000000" stroke-width="1"/>
+   <ellipse cx="639" cy="245" rx="1" ry="1" fill="#000000" stroke="#000000" stroke-width="1"/>
+   <ellipse cx="607" cy="266" rx="1" ry="1" fill="#000000" stroke="#000000" stroke-width="1"/>
+   <ellipse cx="623" cy="266" rx="1" ry="1" fill="#000000" stroke="#000000" stroke-width="1"/>
+   <ellipse cx="639" cy="266" rx="1" ry="1" fill="#000000" stroke="#000000" stroke-width="1"/>
+   <ellipse cx="606" cy="294" rx="1" ry="1" fill="#000000" stroke="#000000" stroke-width="1"/>
+   <ellipse cx="622" cy="294" rx="1" ry="1" fill="#000000" stroke="#000000" stroke-width="1"/>
+   <ellipse cx="638" cy="294" rx="1" ry="1" fill="#000000" stroke="#000000" stroke-width="1"/>
+   <ellipse cx="163" cy="247" rx="1" ry="1" fill="#000000" stroke="#000000" stroke-width="1"/>
+   <ellipse cx="179" cy="247" rx="1" ry="1" fill="#000000" stroke="#000000" stroke-width="1"/>
+   <ellipse cx="195" cy="247" rx="1" ry="1" fill="#000000" stroke="#000000" stroke-width="1"/>
+   <ellipse cx="163" cy="270" rx="1" ry="1" fill="#000000" stroke="#000000" stroke-width="1"/>
+   <ellipse cx="179" cy="270" rx="1" ry="1" fill="#000000" stroke="#000000" stroke-width="1"/>
+   <ellipse cx="195" cy="270" rx="1" ry="1" fill="#000000" stroke="#000000" stroke-width="1"/>
+   <ellipse cx="163" cy="294" rx="1" ry="1" fill="#000000" stroke="#000000" stroke-width="1"/>
+   <ellipse cx="179" cy="294" rx="1" ry="1" fill="#000000" stroke="#000000" stroke-width="1"/>
+   <ellipse cx="195" cy="294" rx="1" ry="1" fill="#000000" stroke="#000000" stroke-width="1"/>
+   <polyline fill="none" points="550,194 407,194 407,246" stroke="#00aaaa" stroke-width="1"/>
+   <polygon fill="#00aaaa" points="407,246 404,232 410,232" stroke="#00aaaa" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="546,121 391,121 391,246" stroke="#00aaaa" stroke-width="1"/>
+   <polygon fill="#00aaaa" points="391,246 388,232 394,232" stroke="#00aaaa" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="539,336 449,336 449,305" stroke="#00aaaa" stroke-width="1"/>
+   <polygon fill="#00aaaa" points="449,305 452,318 446,318" stroke="#00aaaa" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="289,121 375,121 375,246" stroke="#00aaaa" stroke-width="1"/>
+   <polygon fill="#00aaaa" points="375,246 372,232 378,232" stroke="#00aaaa" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="294,194 359,194 359,246" stroke="#00aaaa" stroke-width="1"/>
+   <polygon fill="#00aaaa" points="359,246 356,232 362,232" stroke="#00aaaa" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="283,336 345,336 345,305" stroke="#00aaaa" stroke-width="1"/>
+   <polygon fill="#00aaaa" points="345,305 348,318 342,318" stroke="#00aaaa" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="431,305 431,367" stroke="#00aaaa" stroke-width="1"/>
+   <polygon fill="#00aaaa" points="431,367 428,353 434,353" stroke="#00aaaa" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="384,305 384,366" stroke="#00aaaa" stroke-width="1"/>
+   <polygon fill="#00aaaa" points="384,366 381,352 387,352" stroke="#00aaaa" stroke-width="1" stroke-linejoin="miter"/>
+   <rect x="546" y="95" fill="#ffffff" width="0" height="0" stroke="none" stroke-width="0"/>
+   <defs>
+      <linearGradient id="Gradient1" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#b0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="546" y="95" fill="url(#Gradient1)" width="141" height="53" stroke="#00aaaa" stroke-width="1"/>
+   <text x="616" y="106" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">BE01_Messungen</text>
+   <line x1="546" x2="687" y1="112" y2="112" stroke="#00aaaa" stroke-width="1"/>
+   <text x="551" y="122" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">Time</text>
+   <text x="551" y="135" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">BatchID</text>
+   <text x="596" y="122" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">FLOAT8</text>
+   <text x="596" y="135" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">INT4</text>
+   <text x="644" y="122" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">&lt;pk&gt;</text>
+   <text x="644" y="135" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">&lt;pk,fk&gt;</text>
+   <rect x="550" y="165" fill="#ffffff" width="0" height="0" stroke="none" stroke-width="0"/>
+   <defs>
+      <linearGradient id="Gradient2" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#b0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="550" y="165" fill="url(#Gradient2)" width="137" height="53" stroke="#00aaaa" stroke-width="1"/>
+   <text x="618" y="176" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">BE02_Messungen</text>
+   <line x1="550" x2="687" y1="182" y2="182" stroke="#00aaaa" stroke-width="1"/>
+   <text x="555" y="192" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">Time</text>
+   <text x="555" y="205" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">BatchID</text>
+   <text x="600" y="192" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">FLOAT8</text>
+   <text x="600" y="205" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">INT4</text>
+   <text x="648" y="192" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">&lt;pk&gt;</text>
+   <text x="648" y="205" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">&lt;pk,fk&gt;</text>
+   <rect x="332" y="246" fill="#ffffff" width="0" height="0" stroke="none" stroke-width="0"/>
+   <defs>
+      <linearGradient id="Gradient3" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#b0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="332" y="246" fill="url(#Gradient3)" width="118" height="59" stroke="#00aaaa" stroke-width="1"/>
+   <text x="391" y="257" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Batch</text>
+   <line x1="332" x2="450" y1="263" y2="263" stroke="#00aaaa" stroke-width="1"/>
+   <text x="337" y="273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">BatchID</text>
+   <text x="337" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">BetriebID</text>
+   <text x="337" y="299" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">ProduktID</text>
+   <text x="390" y="273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">INT4</text>
+   <text x="390" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">INT4</text>
+   <text x="390" y="299" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">INT4</text>
+   <text x="421" y="273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">&lt;pk&gt;</text>
+   <text x="421" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">&lt;fk2&gt;</text>
+   <text x="421" y="299" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">&lt;fk1&gt;</text>
+   <rect x="539" y="305" fill="#ffffff" width="0" height="0" stroke="none" stroke-width="0"/>
+   <defs>
+      <linearGradient id="Gradient4" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#b0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="539" y="305" fill="url(#Gradient4)" width="136" height="53" stroke="#00aaaa" stroke-width="1"/>
+   <text x="607" y="316" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">BE13_Messungen</text>
+   <line x1="539" x2="675" y1="322" y2="322" stroke="#00aaaa" stroke-width="1"/>
+   <text x="544" y="332" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">Time</text>
+   <text x="544" y="345" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">BatchID</text>
+   <text x="589" y="332" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">FLOAT8</text>
+   <text x="589" y="345" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">INT4</text>
+   <text x="637" y="332" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">&lt;pk&gt;</text>
+   <text x="637" y="345" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">&lt;pk,fk&gt;</text>
+   <rect x="123" y="94" fill="#ffffff" width="0" height="0" stroke="none" stroke-width="0"/>
+   <defs>
+      <linearGradient id="Gradient5" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#b0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="123" y="94" fill="url(#Gradient5)" width="166" height="59" stroke="#00aaaa" stroke-width="1"/>
+   <text x="206" y="105" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">BE01_Output</text>
+   <line x1="123" x2="289" y1="111" y2="111" stroke="#00aaaa" stroke-width="1"/>
+   <text x="128" y="121" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">Teilcharge</text>
+   <text x="128" y="134" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">BatchID</text>
+   <text x="128" y="147" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">Straße</text>
+   <text x="187" y="121" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">CHAR(2)</text>
+   <text x="187" y="134" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">INT4</text>
+   <text x="187" y="147" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">VARCHAR(10)</text>
+   <text x="262" y="121" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">&lt;pk&gt;</text>
+   <text x="262" y="134" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">&lt;pk,f</text>
+   <rect x="118" y="308" fill="#ffffff" width="0" height="0" stroke="none" stroke-width="0"/>
+   <defs>
+      <linearGradient id="Gradient6" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#b0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="118" y="308" fill="url(#Gradient6)" width="165" height="59" stroke="#00aaaa" stroke-width="1"/>
+   <text x="200" y="319" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">BE13_Output</text>
+   <line x1="118" x2="283" y1="325" y2="325" stroke="#00aaaa" stroke-width="1"/>
+   <text x="123" y="335" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">Teilcharge</text>
+   <text x="123" y="348" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">BatchID</text>
+   <text x="123" y="361" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">Straße</text>
+   <text x="182" y="335" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">CHAR(2)</text>
+   <text x="182" y="348" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">INT4</text>
+   <text x="182" y="361" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">VARCHAR(10)</text>
+   <text x="257" y="335" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">&lt;pk&gt;</text>
+   <text x="257" y="348" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">&lt;pk,f</text>
+   <rect x="129" y="165" fill="#ffffff" width="0" height="0" stroke="none" stroke-width="0"/>
+   <defs>
+      <linearGradient id="Gradient7" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#b0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="129" y="165" fill="url(#Gradient7)" width="165" height="59" stroke="#00aaaa" stroke-width="1"/>
+   <text x="211" y="176" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">BE02_Output</text>
+   <line x1="129" x2="294" y1="182" y2="182" stroke="#00aaaa" stroke-width="1"/>
+   <text x="133" y="192" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">Teilcharge</text>
+   <text x="133" y="205" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">BatchID</text>
+   <text x="133" y="218" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">Straße</text>
+   <text x="192" y="192" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">CHAR(2)</text>
+   <text x="192" y="205" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">INT4</text>
+   <text x="192" y="218" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">VARCHAR(10)</text>
+   <text x="267" y="192" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">&lt;pk&gt;</text>
+   <text x="267" y="205" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">&lt;pk,f</text>
+   <rect x="413" y="367" fill="#ffffff" width="0" height="0" stroke="none" stroke-width="0"/>
+   <defs>
+      <linearGradient id="Gradient8" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#b0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="413" y="367" fill="url(#Gradient8)" width="115" height="53" stroke="#00aaaa" stroke-width="1"/>
+   <text x="470" y="378" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Produkt</text>
+   <line x1="413" x2="528" y1="384" y2="384" stroke="#00aaaa" stroke-width="1"/>
+   <text x="417" y="394" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">ProduktID</text>
+   <text x="470" y="394" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">INT4</text>
+   <text x="501" y="394" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">&lt;pk&gt;</text>
+   <rect x="280" y="366" fill="#ffffff" width="0" height="0" stroke="none" stroke-width="0"/>
+   <defs>
+      <linearGradient id="Gradient9" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#b0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="280" y="366" fill="url(#Gradient9)" width="112" height="53" stroke="#00aaaa" stroke-width="1"/>
+   <text x="336" y="377" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Betrieb</text>
+   <line x1="280" x2="392" y1="383" y2="383" stroke="#00aaaa" stroke-width="1"/>
+   <text x="285" y="393" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">BetriebID</text>
+   <text x="337" y="393" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">INT4</text>
+   <text x="368" y="393" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">&lt;pk&gt;</text>
+   <rect x="329" y="5" fill="#ffffff" width="0" height="0" stroke="none" stroke-width="0"/>
+   <defs>
+      <linearGradient id="Gradient10" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#b0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="329" y="5" fill="url(#Gradient10)" width="150" height="59" stroke="#00aaaa" stroke-width="1"/>
+   <text x="404" y="16" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Control_Limits</text>
+   <line x1="329" x2="479" y1="22" y2="22" stroke="#00aaaa" stroke-width="1"/>
+   <text x="334" y="32" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">Parameter</text>
+   <text x="334" y="45" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">UCL</text>
+   <text x="334" y="58" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">OCL</text>
+   <text x="391" y="32" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">CHAR(256)</text>
+   <text x="391" y="45" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">FLOAT8</text>
+   <text x="391" y="58" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">FLOAT8</text>
+   <text x="451" y="32" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">&lt;pk&gt;</text>
+   <rect x="515" y="9" fill="#ffffff" width="0" height="0" stroke="none" stroke-width="0"/>
+   <defs>
+      <linearGradient id="Gradient11" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#b0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="515" y="9" fill="url(#Gradient11)" width="174" height="56" stroke="#00aaaa" stroke-width="1"/>
+   <text x="602" y="20" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Target_Parameter</text>
+   <line x1="515" x2="689" y1="26" y2="26" stroke="#00aaaa" stroke-width="1"/>
+   <text x="519" y="36" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">Parameter</text>
+   <text x="519" y="49" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">Target</text>
+   <text x="576" y="36" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">VARCHAR(256)</text>
+   <text x="576" y="49" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">VARCHAR(256)</text>
+   <text x="657" y="36" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">&lt;pk&gt;</text>
+   <rect x="137" y="2" fill="#ffffff" width="0" height="0" stroke="none" stroke-width="0"/>
+   <defs>
+      <linearGradient id="Gradient12" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#b0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="137" y="2" fill="url(#Gradient12)" width="150" height="59" stroke="#00aaaa" stroke-width="1"/>
+   <text x="212" y="13" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Grenzwerte</text>
+   <line x1="137" x2="287" y1="19" y2="19" stroke="#00aaaa" stroke-width="1"/>
+   <text x="142" y="29" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">Parameter</text>
+   <text x="142" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">USL</text>
+   <text x="142" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">OSL</text>
+   <text x="199" y="29" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">CHAR(256)</text>
+   <text x="199" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">FLOAT8</text>
+   <text x="199" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">FLOAT8</text>
+   <text x="259" y="29" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start" text-decoration="underline">&lt;pk&gt;</text>
+   <rect x="2" y="102" fill="#ffffff" width="0" height="0" stroke="none" stroke-width="0"/>
+   <defs>
+      <linearGradient id="Gradient13" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#b0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="2" y="102" fill="url(#Gradient13)" width="106" height="225" stroke="#00aaaa" stroke-width="1"/>
+   <text x="55" y="113" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">batch_overview</text>
+   <line x1="2" x2="108" y1="119" y2="119" stroke="#00aaaa" stroke-width="1"/>
+   <text x="7" y="129" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">BatchID</text>
+   <text x="7" y="142" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">ProduktID</text>
+   <text x="7" y="155" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">BetriebID</text>
+   <text x="7" y="168" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">BE01</text>
+   <text x="7" y="181" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">BE02</text>
+   <text x="7" y="194" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">BE03</text>
+   <text x="7" y="206" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">BE04</text>
+   <text x="7" y="219" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">BE05</text>
+   <text x="7" y="232" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">BE06</text>
+   <text x="7" y="245" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">BE07</text>
+   <text x="7" y="258" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">BE08</text>
+   <text x="7" y="271" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">BE09</text>
+   <text x="7" y="284" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">BE10</text>
+   <text x="7" y="297" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">BE11</text>
+   <text x="7" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">BE12</text>
+   <text x="7" y="323" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">BE13</text>
+   <text x="60" y="129" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">INT4</text>
+   <text x="60" y="142" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">INT4</text>
+   <text x="60" y="155" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">INT4</text>
+   <text x="60" y="168" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">INT4</text>
+   <text x="60" y="181" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">INT4</text>
+   <text x="60" y="194" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">INT4</text>
+   <text x="60" y="206" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">INT4</text>
+   <text x="60" y="219" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">INT4</text>
+   <text x="60" y="232" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">INT4</text>
+   <text x="60" y="245" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">INT4</text>
+   <text x="60" y="258" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">INT4</text>
+   <text x="60" y="271" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">INT4</text>
+   <text x="60" y="284" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">INT4</text>
+   <text x="60" y="297" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">INT4</text>
+   <text x="60" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">INT4</text>
+   <text x="60" y="323" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="start">INT4</text>
+</svg>
