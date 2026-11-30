@@ -93,6 +93,7 @@ const PORTFOLIO_DE = {
   "p11.type": "ARBEITSMARKTDATENANALYSE",
   "p11.description": "Entwickelte eine Python-Pipeline, die Stellenanzeigen von LinkedIn und Indeed sammelt und die darin am häufigsten gefragten Kompetenzen ermittelt. PowerShell-Skripte (.ps1) und eine Git-basierte CI-Pipeline automatisieren und testen den Ablauf. Am Ende entsteht ein PDF-Bericht oder eine PowerPoint-Präsentation (.pptx).",
   "p11.diagram": "Pipeline-Architektur ansehen ↗",
+  "p11.report": "Beispielergebnisse im Bericht ansehen ↗",
   "p10.type": "SANOFI · FRANKFURT AM MAIN",
   "p10.title": "Prozessüberwachung in der biochemischen Produktion",
   "p10.description": "Analysierte industrielle Prozessdaten mit Z-Scores und Boxplots, um Anomalien zu identifizieren. Implementierte ein neuronales Netz zur Unterstützung der Prozessüberwachung und Ausreißererkennung. Baute eine CI/CD-Pipeline zur Automatisierung von Tests und Deployment einer interaktiven Dashboard-Anwendung auf.",
