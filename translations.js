@@ -74,6 +74,7 @@ const PORTFOLIO_DE = {
   "projects.ai": "KI-Anwendungen",
   "p1.structure": "Modellstruktur des AR(1)-HMM ↗",
   "p1.algorithm": "Baum-Welch-Algorithmus ↗",
+  "p1.marketCycle": "Zyklus der Marktphasen ↗",
   "p1.art": "VERBORGENE REGIME · RATINGÜBERGÄNGE",
   "p1.type": "MASTERARBEIT · FORSCHUNG",
   "p1.title": "Ratingmigrationen mit AR(1)-HMM modellieren",
