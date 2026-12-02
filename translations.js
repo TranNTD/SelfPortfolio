@@ -82,6 +82,7 @@ const PORTFOLIO_DE = {
   "p1.tag2": "Hidden-Markov-Modelle",
   "p1.tag3": "Statistische Modellierung",
   "p2.monitoring": "Datendrift-Monitoring",
+  "p2.deviceImage": "EEG-Gerät ↗",
   "p2.orchestrationImage": "Orchestrierung des MLOps-Workflows ↗",
   "p2.monitoringImage": "Pipeline für Datendrift-Monitoring ↗",
   "p2.cicdImage": "GitLab-CI/CD-Pipeline ↗",

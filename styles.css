@@ -362,9 +362,9 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--accent);outline-of
 
 .project-gallery {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:16px;background:var(--surface-2);border-bottom:1px solid var(--line)}
 .project-gallery figure {margin:0;min-width:0}
-.project-gallery :is(.eeg-orchestration, .project-gallery-lead) {grid-column:1 / -1}
+.project-gallery .project-gallery-lead {grid-column:1 / -1}
 .project-gallery a {display:flex;align-items:center;justify-content:center;height:135px;padding:6px;background:#fff;border:1px solid var(--line);border-radius:5px}
-.project-gallery .eeg-orchestration a {height:auto;aspect-ratio:834 / 582}
+.project-gallery .eeg-gallery-first-row a {height:auto;aspect-ratio:4 / 3}
 .project-gallery .project-gallery-lead a {height:auto}
 .project-gallery .project-gallery-lead img {height:auto}
 .project-gallery img {display:block;width:100%;height:100%;object-fit:contain}
