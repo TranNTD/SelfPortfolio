@@ -192,8 +192,8 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--accent);outline-of
 .project-tags,.skill-tags {display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
 .project-tags span,.skill-tags span {padding:5px 8px;border-radius:4px;border:1px solid var(--line);background:var(--surface-2);color:var(--muted);font-size:10px;font-weight:600}
 /* Experience */
-.experience-grid {display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}
-.experience-photo {display:block;width:35%;height:auto;margin-top:24px;border:1px solid var(--line);border-radius:9px}
+.experience-grid {display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:70px;container-type:inline-size}
+.experience-photo {display:block;width:35%;width:35cqw;max-width:100%;height:auto;margin-top:24px;border:1px solid var(--line);border-radius:9px}
 .timeline {border-left:1px solid var(--line);margin-left:6px}
 .timeline-item {display:grid;grid-template-columns:100px minmax(0,1fr);gap:18px;position:relative;padding:0 0 33px 24px}
 .timeline-item:last-child {padding-bottom:0}
@@ -357,8 +357,10 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--accent);outline-of
 .thesis-gallery a {display:flex;align-items:center;justify-content:center;height:210px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:5px}
 .thesis-gallery img {display:block;width:100%;height:100%;object-fit:contain}
 .thesis-gallery figcaption {margin-top:8px;font-size:12px;line-height:1.5;color:var(--muted)}
-.thesis-gallery .thesis-market-cycle {grid-column:1 / -1}
-.thesis-gallery .thesis-market-cycle a {height:auto;aspect-ratio:756 / 492;max-height:320px}
+.thesis-gallery :is(.thesis-market-cycle, .thesis-rating-illustration) {grid-column:1 / -1}
+.thesis-gallery :is(.thesis-market-cycle, .thesis-rating-illustration) a {height:auto;max-height:320px}
+.thesis-gallery .thesis-market-cycle a {aspect-ratio:680 / 430}
+.thesis-gallery .thesis-rating-illustration a {aspect-ratio:1886 / 1086}
 @media (max-width:380px) {
   .thesis-gallery {grid-template-columns:1fr}
 }
