@@ -193,6 +193,7 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--accent);outline-of
 .project-tags span,.skill-tags span {padding:5px 8px;border-radius:4px;border:1px solid var(--line);background:var(--surface-2);color:var(--muted);font-size:10px;font-weight:600}
 /* Experience */
 .experience-grid {display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}
+.experience-photo {display:block;width:min(100%,280px);height:auto;margin-top:24px;border:1px solid var(--line);border-radius:9px}
 .timeline {border-left:1px solid var(--line);margin-left:6px}
 .timeline-item {display:grid;grid-template-columns:100px minmax(0,1fr);gap:18px;position:relative;padding:0 0 33px 24px}
 .timeline-item:last-child {padding-bottom:0}
